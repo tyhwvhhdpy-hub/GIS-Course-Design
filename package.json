@@ -1,0 +1,9 @@
+{
+  "name": "gis-course-design",
+  "version": "0.9.0",
+  "private": true,
+  "description": "地理信息系统课程设计：a/b水系统一修订",
+  "scripts": {"render": "python3 scripts/unify_rivers.py && node scripts/render_ab.cjs"},
+  "dependencies": {"sharp": "0.35.5"},
+  "engines": {"node": ">=20"}
+}

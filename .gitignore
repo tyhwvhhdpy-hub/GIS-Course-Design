@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+inputs/
+outputs/Fujian_AB_rivers_unified.svg
+outputs/Fujian_AB_rivers_unified.png
+outputs/removed_rivers_mask.svg

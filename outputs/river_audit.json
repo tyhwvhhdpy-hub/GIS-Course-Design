@@ -1,0 +1,23 @@
+{
+  "source_sha256": "164c16d17b2a89a06d8e360d2038c9fe10c82fbb7011c17f8fc0482696dfbb18",
+  "a_original_segments": 10,
+  "b_original_segments": 18,
+  "b_removed": {
+    "Huai River": 2,
+    "Amur River": 6
+  },
+  "b_final_segments": 10,
+  "final_rivers": [
+    "Yangtze River",
+    "Yellow River"
+  ],
+  "a_svg_unchanged": true,
+  "c_svg_unchanged_before_cropping": true,
+  "note": "Segment counts are not river counts. Only a/b are delivered; full c requires original teacher source restoration.",
+  "render": {
+    "changed_pixels": 2619,
+    "changed_pixels_outside_b": 0,
+    "a_original_pixels_unchanged": true,
+    "original_axis_and_label_pixels_preserved": true
+  }
+}
